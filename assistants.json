@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "sync_file": "shared/personal_sync.md",
+  "max_sync_lines": 80,
+  "assistants": [
+    {
+      "id": "work",
+      "name": "工作助手",
+      "enabled": true,
+      "min_turns_before_compact": 24,
+      "memory_file": "memories/work.md",
+      "scope": "日常任务拆解、技术评审与排查记录（不包含敏感凭证）"
+    },
+    {
+      "id": "life",
+      "name": "生活管家",
+      "enabled": true,
+      "min_turns_before_compact": 20,
+      "memory_file": "memories/life.md",
+      "scope": "作息、备忘与日常效率脚本（与工作内容物理隔离）"
+    },
+    {
+      "id": "learning",
+      "name": "学习助手",
+      "enabled": true,
+      "min_turns_before_compact": 20,
+      "memory_file": "memories/learning.md",
+      "scope": "每日短练习、复盘卡片与知识检索"
+    },
+    {
+      "id": "content",
+      "name": "内容与开源助手",
+      "enabled": true,
+      "min_turns_before_compact": 20,
+      "memory_file": "memories/content.md",
+      "scope": "脱敏技术写作、开源 README 与发布复盘"
+    }
+  ]
+}
